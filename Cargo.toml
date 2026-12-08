@@ -1,0 +1,17 @@
+[package]
+name = "laravel-server-timing"
+version = "0.1.0"
+edition = "2021"
+description = "Application response-header timing middleware for Laravel Rust and Tower"
+license = "MIT"
+repository = "https://github.com/byteminus/laravel-server-timing"
+
+[dependencies]
+http = "1"
+tower-layer = "0.3"
+tower-service = "0.3"
+
+[dev-dependencies]
+axum = "0.8"
+tokio = { version = "1", features = ["macros", "rt"] }
+tower = { version = "0.5", features = ["util"] }
