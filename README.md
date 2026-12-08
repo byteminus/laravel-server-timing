@@ -5,7 +5,7 @@ Report the time a request spends in your Laravel Rust or Tower application befor
 ## Install
 
 ```sh
-cargo add laravel-server-timing --git https://github.com/byteminus/laravel-server-timing --tag v0.1.0
+cargo add laravel-server-timing --git https://github.com/byteminus/laravel-server-timing --tag v1.0.0
 ```
 
 ## Laravel Rust
@@ -39,3 +39,6 @@ Timing headers expose application performance information to clients. Enable the
 Run `cargo test --all-targets` to verify formatting and Axum response behavior.
 
 MIT licensed. An independent Byteminus package.
+
+
+See the package documentation for Laravel Rust integration. This release documents compatibility with the Laravel Rust 0.2 API.

@@ -1,6 +1,6 @@
 [package]
 name = "laravel-server-timing"
-version = "0.1.0"
+version = "1.0.0"
 edition = "2021"
 description = "Application response-header timing middleware for Laravel Rust and Tower"
 license = "MIT"
