@@ -2,11 +2,13 @@
 
 Report the time a request spends in your Laravel Rust or Tower application before its response headers are ready. The middleware appends one `app` metric to `Server-Timing`, preserving metrics already present on the response.
 
-## Install
+## Install from GitHub
 
 ```sh
 cargo add laravel-server-timing --git https://github.com/byteminus/laravel-server-timing --tag v1.0.0
 ```
+
+The GitHub tag is unchanged. The crates.io release uses the package name `byteminus-laravel-server-timing` and retains the Rust import name `laravel_server_timing`.
 
 ## Laravel Rust
 

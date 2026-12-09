@@ -1,10 +1,13 @@
 [package]
-name = "laravel-server-timing"
+name = "byteminus-laravel-server-timing"
 version = "1.0.0"
 edition = "2021"
 description = "Application response-header timing middleware for Laravel Rust and Tower"
 license = "MIT"
 repository = "https://github.com/byteminus/laravel-server-timing"
+
+[lib]
+name = "laravel_server_timing"
 
 [dependencies]
 http = "1"
